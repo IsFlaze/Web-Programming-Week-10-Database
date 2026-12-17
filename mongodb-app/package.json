@@ -1,0 +1,8 @@
+{
+  "name": "latihan-users-mongodb",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CRUD pengguna sederhana dengan MongoDB dan dokumen fleksibel",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "dotenv": "^16.4.7", "express": "^4.21.2", "mongodb": "^6.12.0" }
+}

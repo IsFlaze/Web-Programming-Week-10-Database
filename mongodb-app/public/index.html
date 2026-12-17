@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Pengguna · MongoDB</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="layout">
+    <header class="topbar"><a class="brand" href="/">db<span>lab</span></a><span class="db-badge mongo"><i></i> MONGODB</span></header>
+    <section class="intro"><p class="eyebrow">LATIHAN DATABASE · 02</p><h1>Kelola pengguna<span>.</span></h1><p>Aplikasi sederhana dengan dokumen fleksibel di koleksi MongoDB.</p></section>
+    <section class="panel form-panel"><div class="panel-heading"><div><p class="eyebrow">FORMULIR</p><h2 id="form-title">Tambah pengguna</h2></div><span class="step">CRUD / MONGODB</span></div>
+      <form id="user-form"><input id="user-id" type="hidden"><div class="fields"><label>Nama<input id="name" name="name" placeholder="Jane Doe" maxlength="100" required></label><label>Email<input id="email" name="email" type="email" placeholder="jane@example.com" maxlength="254" required></label><label>Umur<input id="age" name="age" type="number" min="0" max="150" placeholder="20" required></label></div><label class="extra-field">Properti tambahan <span class="optional">OPSIONAL · JSON</span><textarea id="extra" rows="2" placeholder='{"preferences":{"theme":"dark"}}'></textarea><small>Tambahkan properti selain name, email, dan age untuk melihat fleksibilitas dokumen.</small></label><div class="form-actions"><p>Koleksi: <code>users</code></p><div><button id="cancel-edit" class="button secondary" type="button" hidden>Batal</button><button class="button primary" type="submit"><span id="submit-label">Simpan pengguna</span><span aria-hidden="true"> ↗</span></button></div></div></form>
+    </section>
+    <section class="panel list-panel"><div class="panel-heading"><div><p class="eyebrow">DATABASE</p><h2>Daftar pengguna <span id="count" class="count">0</span></h2></div><button id="refresh" class="icon-button" type="button" aria-label="Muat ulang daftar">↻</button></div><p id="notice" class="notice" role="status" hidden></p><div class="table-wrap"><table><thead><tr><th>Pengguna</th><th>Email</th><th>Umur</th><th>Aksi</th></tr></thead><tbody id="users"><tr><td class="empty" colspan="4">Memuat data…</td></tr></tbody></table></div></section>
+    <footer><span>PEMROGRAMAN WEB · BASIS DATA</span><a href="http://localhost:3001">Coba versi MySQL <span>↗</span></a></footer>
+  </main>
+</body>
+</html>
